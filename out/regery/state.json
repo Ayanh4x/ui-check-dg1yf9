@@ -11,7 +11,7 @@
    "ph": "",
    "txt": "Try New Design",
    "r": [
-    875,
+    868,
     -499,
     168,
     32
@@ -25,7 +25,7 @@
    "ph": "domain.com",
    "txt": "",
    "r": [
-    976,
+    968,
     -437,
     176,
     32
@@ -39,7 +39,7 @@
    "ph": "",
    "txt": "",
    "r": [
-    1124,
+    1116,
     -430,
     18,
     18
@@ -53,7 +53,7 @@
    "ph": "",
    "txt": "",
    "r": [
-    1160,
+    1152,
     -432,
     38,
     22
@@ -67,7 +67,7 @@
    "ph": "",
    "txt": "",
    "r": [
-    1206,
+    1198,
     -433,
     24,
     24
@@ -81,7 +81,7 @@
    "ph": "Username",
    "txt": "weilin2026",
    "r": [
-    408,
+    400,
     -55,
     536,
     40
@@ -95,7 +95,7 @@
    "ph": "Email",
    "txt": "x8u6udqqe2@ooynib.com",
    "r": [
-    408,
+    400,
     -3,
     536,
     40
@@ -109,7 +109,7 @@
    "ph": "Password",
    "txt": "Ns7pQ2xLm9#Kd4sR",
    "r": [
-    408,
+    400,
     195,
     536,
     40
@@ -123,7 +123,7 @@
    "ph": "",
    "txt": "",
    "r": [
-    910,
+    902,
     202,
     26,
     26
@@ -137,7 +137,7 @@
    "ph": "Confirm Password",
    "txt": "Ns7pQ2xLm9#Kd4sR",
    "r": [
-    408,
+    400,
     347,
     536,
     40
@@ -151,7 +151,7 @@
    "ph": "",
    "txt": "",
    "r": [
-    910,
+    902,
     354,
     26,
     26
@@ -165,7 +165,7 @@
    "ph": "",
    "txt": "Create Account",
    "r": [
-    408,
+    400,
     549,
     536,
     54
@@ -179,7 +179,7 @@
    "ph": "",
    "txt": "Sign Up with Google",
    "r": [
-    408,
+    400,
     637,
     536,
     48
@@ -193,7 +193,7 @@
    "ph": "",
    "txt": "Sign Up with Facebook",
    "r": [
-    408,
+    400,
     697,
     536,
     48
@@ -207,7 +207,7 @@
    "ph": "",
    "txt": "",
    "r": [
-    1738,
+    1723,
     24,
     16,
     16
@@ -221,7 +221,7 @@
    "ph": "Find affordable domain name",
    "txt": "",
    "r": [
-    129,
+    122,
     8,
     180,
     40
@@ -235,7 +235,7 @@
    "ph": "",
    "txt": "SEARCH DOMAIN",
    "r": [
-    309,
+    301,
     8,
     137,
     40
@@ -249,7 +249,7 @@
    "ph": "",
    "txt": "",
    "r": [
-    1167,
+    1160,
     17,
     38,
     22
@@ -263,7 +263,7 @@
    "ph": "",
    "txt": "",
    "r": [
-    1213,
+    1206,
     16,
     24,
     24
@@ -277,7 +277,7 @@
    "ph": "",
    "txt": "Customize",
    "r": [
-    831,
+    816,
     814,
     142,
     40
@@ -291,7 +291,7 @@
    "ph": "",
    "txt": "Accept All",
    "r": [
-    989,
+    974,
     814,
     142,
     40
@@ -305,7 +305,7 @@
    "ph": "",
    "txt": "Accept Necessary",
    "r": [
-    1146,
+    1131,
     814,
     196,
     40
@@ -319,7 +319,7 @@
    "ph": "",
    "txt": "",
    "r": [
-    941,
+    934,
     207,
     38,
     38
@@ -333,7 +333,7 @@
    "ph": "",
    "txt": "Maybe later",
    "r": [
-    558,
+    551,
     655,
     105,
     38
@@ -347,7 +347,7 @@
    "ph": "",
    "txt": "Try new design",
    "r": [
-    679,
+    672,
     655,
     129,
     38
@@ -358,7 +358,7 @@
   {
    "src": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6Lfe4ecUAAAAAIxF5o-pwBxeh7Mx38GpggsY2gTF&co=aHR0cHM6Ly93d3cubmFtZXNpbG8uY29tOjQ0Mw..&hl=",
    "r": [
-    524,
+    516,
     411,
     304,
     78
@@ -626,21 +626,6 @@
  ],
  "log": [
   {
-   "job": "regery",
-   "repo": "Ayanh4x/ui-check-dg1yf9",
-   "ev": "start",
-   "t": "17:21:17"
-  },
-  {
-   "m": "POST",
-   "s": 204,
-   "u": "79&sct=1&seg=0&dl=https%3A%2F%2Fregery.com%2Fsignup%3FreturnUrl%3D%2Fcart%2Fpreview&dt=Sign%20Up%20%26%20Sign%20In&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=833",
-   "post": "",
-   "body": "",
-   "ev": "net",
-   "t": "17:21:25"
-  },
-  {
    "m": "POST",
    "s": 204,
    "u": "798305679&sct=1&seg=0&dl=https%3A%2F%2Fregery.com%2Fsignup%3FreturnUrl%3D%2Fcart%2Fpreview&dt=Sign%20Up%20%26%20Sign%20In&en=page_view&_fv=1&_ss=1&_ee=1&tfd=944",
@@ -789,10 +774,25 @@
    "body": "{\"commit\":\"8198769b\",\"designMode\":\"legacy\"}",
    "ev": "net",
    "t": "17:38:38"
+  },
+  {
+   "m": "GET",
+   "s": 200,
+   "u": "https://www.namesilo.com/frontend/api/version",
+   "post": "",
+   "body": "{\"commit\":\"8198769b\",\"designMode\":\"legacy\"}",
+   "ev": "net",
+   "t": "17:43:36"
+  },
+  {
+   "seq": 4,
+   "res": "[('click', 550, 450), ('sleep', 4)]",
+   "ev": "cmds",
+   "t": "17:43:40"
   }
  ],
- "seq": 4,
- "shot": "shot_004.jpg",
- "cmd_seq": 3,
- "last_cmds": "[('eval', '{\"u\":\"weilin2026\",\"e\":\"x8u6udqqe2@ooynib.com\",\"pl\":16}'), ('sleep', 2)]"
+ "seq": 5,
+ "shot": "shot_005.jpg",
+ "cmd_seq": 4,
+ "last_cmds": "[('click', 550, 450), ('sleep', 4)]"
 }
