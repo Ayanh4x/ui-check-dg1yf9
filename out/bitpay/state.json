@@ -1,127 +1,565 @@
 {
- "url": "https://bitpay.com/authenticate/signup",
- "title": "Just a moment...",
- "text": "bitpay.com\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nRay ID: a701c655ada62e05\nPerformance and Security by Cloudflare\nPrivacy",
- "inputs": [],
+ "url": "https://www.bitpay.com/",
+ "title": "BitPay: The Best Crypto App to Pay with Crypto + Accept Payments |",
+ "text": "The all-in-one super app for crypto.\n\nGet the App\n\nSelect Language\nEnglish\nEnglish (United Kingdom)\n\nOVER 1 MILLION WALLETS CREATED\n\nBuy it, store it, use it. Do it all with BitPay.\n\nBitPay powers your crypto journey with tools to manage, build, and use your portfolio with total control and endless possibilities.\n\nGet the App\n\nBitPay turns 15:\nCelebrate with deals in the app\n\nFaster, cheaper, multichain crypto utility with Solana.\n\nCrypto Payments, Upgraded: \nArbitrum, Optimism & Base Now Supported\n\nBuy or swap crypto at competitive rates. Every time.\n\nWe compare offers from the best providers so you always get the most crypto for your money, with transparent pricing and multiple payment options.\n\nBuy Crypto\n\nSwap Crypto\n\nEverything you need in a crypto app, nothing you don’t.\n\nStore your assets with a self-custody wallet.\n\nManage multiple wallets across the top networks.\n\nInstantly buy BTC and hundreds of other cryptocurrencies.\n\nExchange thousands of crypto pairs with a tap.\n\nSpend crypto, buy gift cards, and pay off bills from your wallet.\n\nGet the App\n\nPay your bills with crypto\n\nMake bill payments on everything from credit cards to mortgages, all with the convenience and smooth experience that only blockchain payments can provide.\n\nGet the BitPay App to Start\n\nPay Bills on Web\n\nGeographic restrictions apply. See terms and conditions for more information.\nFeatured blog posts\n\nNews\n\nNovember 18, 2026\n\nThreshold Signature Wallets Beta Now Available in the BitPay App\n\nRead Article\n\nBlockchain Education\n\nNovember 17, 2026\n\nUsing Multisig Wallets to Secure Your Crypto Assets\n\nNews\n\nJune 10, 2026\n\nBitPay Turns 15: Celebrate with Deals in the App\n\nSpend Your Crypto\n\nMay 13, 2026\n\nWhat Can I Buy with Bitcoin? A Complete Guide on How to Spend Crypto\nWe’re here to help\n\nSupport is just a few taps away. Get your questions answered by using our help library.\n\nGet help\n\nFor Businesses\n\nOnline Crypto Payments\n\nStablecoin Payments\n\nEmail Billing\n\nCrypto Payouts\n\nIn-store Payments\n\nCrypto Donations\n\nNFTs\n\nExchange Rates\n\nBusiness FAQs\n\nPricing\n\nResources\n\nSavings Calculator\n\nFor Individuals\n\nCrypto Wallet\n\nBrowser Extension\n\nSpend Crypto\n\nMerchant Directory\n\nBuy Gift Cards\n\nBuy Crypto\n\nBlog\n\nSupport\n\nDevelopers\n\nIntegrations\n\nBitcore\n\nInsight\n\nOpen Source\n\nPGP Keys\n\nStatus\n\nCompany\n\nAbout\n\nCareers\n\nPress\n\nBrand Guide\n\nStats\n\nLegal\n\nTrust Center\n\nPrivacy\n\nComplaints\n\nYour Privacy Choices\n\nAccessibility Statement\n\nSustainability Transparency\n\nSupported Crypto Assets\n\nConflict of Interest Disclosure\n\nTransaction Information\n\nPricing\n\nNMLS ID#1496848\n\nBitPay is licensed to engage in Virtual Currency Business Activity by the New York State Department of Financial Services.\n\nGPC Status:\nDisabled\nSubscribe\n\nBy submitting this form, you agree to receive marketing and other communications from BitPay about BitPay products and other company updates. You can unsubscribe from these communications at anytime. For more information on our privacy practices, please review our Privacy Policy.\n\nCopyright\n\n©\n\n2026\n\nBitPay.\n\nAll\n\nrights\n\nreserved.\n\nPayment processing services provided by BitPay Inc. and BitPay B.V. BitPay Wallet provided by BitPay Software, LLC.\n\n          \nCookie Settings\n\nWe use cookies to enable basic website functionality, personalize content, run ads, and analyze traffic. You can disable certain types of cookies, though doing so may impact your experience on the site. For information on the specific cookies we use, please see our Cookie Policy\n\nReject all\nCustomize\nAccept all",
+ "inputs": [
+  {
+   "tag": "SELECT",
+   "type": "select-one",
+   "name": "",
+   "id": ":R56kqn6ralp:",
+   "ph": "",
+   "txt": "English\nEnglish (United Kingdom)",
+   "r": [
+    1240,
+    108,
+    38,
+    38
+   ]
+  },
+  {
+   "tag": "BUTTON",
+   "type": "button",
+   "name": "",
+   "id": "",
+   "ph": "",
+   "txt": "",
+   "r": [
+    92,
+    754,
+    40,
+    40
+   ]
+  },
+  {
+   "tag": "BUTTON",
+   "type": "button",
+   "name": "",
+   "id": "",
+   "ph": "",
+   "txt": "",
+   "r": [
+    620,
+    754,
+    40,
+    40
+   ]
+  },
+  {
+   "tag": "INPUT",
+   "type": "email",
+   "name": "",
+   "id": "",
+   "ph": "Enter email",
+   "txt": "",
+   "r": [
+    76,
+    5485,
+    188,
+    40
+   ]
+  },
+  {
+   "tag": "INPUT",
+   "type": "text",
+   "name": "website",
+   "id": "",
+   "ph": "",
+   "txt": "",
+   "r": [
+    -9923,
+    -4514,
+    163,
+    20
+   ]
+  },
+  {
+   "tag": "BUTTON",
+   "type": "submit",
+   "name": "",
+   "id": "",
+   "ph": "",
+   "txt": "Subscribe",
+   "r": [
+    263,
+    5485,
+    111,
+    40
+   ]
+  },
+  {
+   "tag": "BUTTON",
+   "type": "submit",
+   "name": "",
+   "id": "bp-cookie-btn-reject-all",
+   "ph": "",
+   "txt": "Reject all",
+   "r": [
+    948,
+    819,
+    113,
+    36
+   ]
+  },
+  {
+   "tag": "BUTTON",
+   "type": "submit",
+   "name": "",
+   "id": "bp-cookie-btn-customize",
+   "ph": "",
+   "txt": "Customize",
+   "r": [
+    1071,
+    819,
+    113,
+    36
+   ]
+  },
+  {
+   "tag": "BUTTON",
+   "type": "submit",
+   "name": "",
+   "id": "bp-cookie-btn-accept-all",
+   "ph": "",
+   "txt": "Accept all",
+   "r": [
+    1193,
+    819,
+    113,
+    36
+   ]
+  }
+ ],
  "iframes": [],
  "links": [
   {
-   "t": "Cloudflare",
-   "h": "https://www.cloudflare.com?utm_source=challenge&utm_campaign=m"
+   "t": "Get the App",
+   "h": "./download"
+  },
+  {
+   "t": "",
+   "h": "./"
+  },
+  {
+   "t": "Get the App",
+   "h": "./download"
+  },
+  {
+   "t": "BitPay turns 15:\nCelebrate with deals in the app",
+   "h": "./blog/bitpay-turns-15"
+  },
+  {
+   "t": "Faster, cheaper, multichain crypto utility with Solana.",
+   "h": "./blog/bitpay-now-supports-solana"
+  },
+  {
+   "t": "Crypto Payments, Upgraded: \nArbitrum, Optimism & Base Now Su",
+   "h": "./blog/pay-on-arbitrum-optimism-base"
+  },
+  {
+   "t": "Buy Crypto",
+   "h": "./buy-crypto"
+  },
+  {
+   "t": "Swap Crypto",
+   "h": "./swap-crypto"
+  },
+  {
+   "t": "Get the App",
+   "h": "./wallet"
+  },
+  {
+   "t": "",
+   "h": "https://apps.apple.com/us/app/bitpay-secure-crypto-wallet/id1149581638?platform=iphone"
+  },
+  {
+   "t": "",
+   "h": "https://play.google.com/store/apps/details?id=com.bitpay.wallet&hl=en_US"
+  },
+  {
+   "t": "",
+   "h": "https://apps.apple.com/us/app/bitpay/id1440200291?mt=12"
+  },
+  {
+   "t": "Get the BitPay App to Start",
+   "h": "./download"
+  },
+  {
+   "t": "Pay Bills on Web",
+   "h": "https://bitpay.com/id/bill-pay"
+  },
+  {
+   "t": "News\n\nNovember 18, 2026\n\nThreshold Signature Wallets Beta No",
+   "h": "./blog/threshold-signature-wallet"
+  },
+  {
+   "t": "Blockchain Education\n\nNovember 17, 2026\n\nUsing Multisig Wall",
+   "h": "./blog/multisig-wallet-security"
+  },
+  {
+   "t": "News\n\nJune 10, 2026\n\nBitPay Turns 15: Celebrate with Deals i",
+   "h": "./blog/bitpay-turns-15"
+  },
+  {
+   "t": "Spend Your Crypto\n\nMay 13, 2026\n\nWhat Can I Buy with Bitcoin",
+   "h": "./blog/what-can-you-buy-with-bitcoin"
+  },
+  {
+   "t": "Get help",
+   "h": "https://support.bitpay.com/hc/en-us"
+  },
+  {
+   "t": "Online Crypto Payments",
+   "h": "./online-payments"
+  },
+  {
+   "t": "Stablecoin Payments",
+   "h": "./stablecoin-payments"
+  },
+  {
+   "t": "Email Billing",
+   "h": "./billing"
+  },
+  {
+   "t": "Crypto Payouts",
+   "h": "./send"
+  },
+  {
+   "t": "In-store Payments",
+   "h": "./retail"
+  },
+  {
+   "t": "Crypto Donations",
+   "h": "./nonprofits"
+  },
+  {
+   "t": "NFTs",
+   "h": "./nfts"
+  },
+  {
+   "t": "Exchange Rates",
+   "h": "./exchange-rates"
+  },
+  {
+   "t": "Business FAQs",
+   "h": "https://support.bitpay.com/hc/en-us"
+  },
+  {
+   "t": "Pricing",
+   "h": "./pricing"
+  },
+  {
+   "t": "Resources",
+   "h": "./resources"
+  },
+  {
+   "t": "Savings Calculator",
+   "h": "./savings-calculator"
+  },
+  {
+   "t": "Crypto Wallet",
+   "h": "./wallet"
+  },
+  {
+   "t": "Browser Extension",
+   "h": "./extension"
+  },
+  {
+   "t": "Spend Crypto",
+   "h": "./spend-crypto"
+  },
+  {
+   "t": "Merchant Directory",
+   "h": "./directory"
+  },
+  {
+   "t": "Buy Gift Cards",
+   "h": "./gift-cards"
+  },
+  {
+   "t": "Buy Crypto",
+   "h": "./buy-crypto"
+  },
+  {
+   "t": "Blog",
+   "h": "./blog"
+  },
+  {
+   "t": "Support",
+   "h": "https://support.bitpay.com/hc/en-us"
+  },
+  {
+   "t": "Integrations",
+   "h": "https://developer.bitpay.com/docs/bitpay-integration-guide"
+  },
+  {
+   "t": "Bitcore",
+   "h": "https://bitcore.io/"
+  },
+  {
+   "t": "Insight",
+   "h": "https://bitpay.com/insight/"
+  },
+  {
+   "t": "Open Source",
+   "h": "https://github.com/bitpay"
+  },
+  {
+   "t": "PGP Keys",
+   "h": "https://www.bitpay.com/pgp-keys"
+  },
+  {
+   "t": "Status",
+   "h": "https://status.bitpay.com/"
+  },
+  {
+   "t": "About",
+   "h": "./about"
+  },
+  {
+   "t": "Careers",
+   "h": "./careers"
+  },
+  {
+   "t": "Press",
+   "h": "./press"
+  },
+  {
+   "t": "Brand Guide",
+   "h": "./brand"
+  },
+  {
+   "t": "Stats",
+   "h": "./stats"
+  },
+  {
+   "t": "Legal",
+   "h": "https://www.bitpay.com/legal"
+  },
+  {
+   "t": "Trust Center",
+   "h": "https://trust.bitpay.com/"
   },
   {
    "t": "Privacy",
-   "h": "https://www.cloudflare.com/privacypolicy/"
+   "h": "https://www.bitpay.com/about/privacy"
+  },
+  {
+   "t": "Complaints",
+   "h": "https://www.bitpay.com/legal/complaints"
+  },
+  {
+   "t": "Accessibility Statement",
+   "h": "https://www.bitpay.com/legal/accessibility"
+  },
+  {
+   "t": "Sustainability Transparency",
+   "h": "https://support.bitpay.com/hc/en-us/articles/37653426741133-Sustainability-Transparency-MICA"
+  },
+  {
+   "t": "Supported Crypto Assets",
+   "h": "https://www.bitpay.com/legal/crypto-assets-supported"
+  },
+  {
+   "t": "Conflict of Interest Disclosure",
+   "h": "https://www.bitpay.com/legal/conflict-of-interest"
+  },
+  {
+   "t": "Transaction Information",
+   "h": "https://www.bitpay.com/legal/transaction-information"
+  },
+  {
+   "t": "Pricing",
+   "h": "./pricing"
   }
  ],
  "tag": "start",
  "frames_all": [
-  "https://bitpay.com/authenticate/signup",
-  "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/cz0uc/0x4AAAAAAADnPIDROrmt1Wwj/ligh"
+  "https://www.bitpay.com/",
+  "https://www.googletagmanager.com/ns.html?id=GTM-572XWWXK",
+  "https://framer.com/edit?framerSiteId=2aa035558c80976a1f5e09e21efa22298ca8aaac3bf30671578955bcdc39bfb1&source=www.bitpay."
  ],
  "log": [
   {
-   "job": "bitpay",
-   "repo": "Ayanh4x/ui-check-dg1yf9",
-   "ev": "start",
-   "t": "17:21:29"
+   "m": "POST",
+   "s": 200,
+   "u": "Fgwbs9vpTO9jPCc/a701c97e1e077c80/Ci1M_X9plkAwYwe_vi-7mpYyNljez88s3rqNQadwDYXirVtKKqKKarGX9Jz8kDRw3EXDiiRsOdwAfBoR3Wtr-4dSKPzrOlKuFSkSWdRHxC671XEZ2uUhPiazIv9oOcI",
+   "post": "$���i�\u001eH�\u0014>��> \u00067(n���\n���.��: ��d����뱭�e�O\u00006\u001d���]��wQ�Xc���~�FFb\u0005�+\u0018���\u0000\u0017_�E�ƪ\rsZ\u0018*���1t;\u0004(�P��\fP[\u0017w��5�\u0007ې��t+,8IlPѰ�\u0006�\u0007�r�)�h�\u0017���(&����\u0015F�\u0001:i�g����:ף��\u0016�\u001d��~���@��!8G�N\u000e=\u001e��Ǎ�?�X�s�G��u0uà\u0018\u0016��c���&�\u0002�4Q�[�'�o��3j\u0014�6�,�\t�È��F?UK�?CY��A�?��\u000e\u001eF�'������o����`�r\\�u�n�\u0003\u0018dc$�ݒD4�p�\u0012 uQB~oL��\u0017�)���H�e",
+   "body": "",
+   "ev": "net",
+   "t": "17:34:44"
   },
   {
    "m": "POST",
    "s": 200,
-   "u": "OMDjHGhy0cVuruY/a701c325ab8cc4a7/CkaGX3TT9aQpdoNFqzQ5UOkliq8avLUV9SeUxYGyKqdDR-oGJIeekeuv8_sn1uDQeaMcbilDwJdHpkCt4-cJpzEQz6MJqQJhgKnb3hidJ1ZB9jxqKcB11B6glQIGSqA",
-   "post": "���)\u0016ԩ�@��2^�y)3\u0016�氾�Ϝe���/����\u000b^r��l<���&�T�r Mp���̃\u001e��$�\u001a\u001d\u0018�\u0011�p?i/\u0000�7�����^�U9U�V�޶��G�22\u0014MY��$g�\tņw֍5\u001cUɝ \u00151G�2�\n�\u0001\u0013��\u001f'��R��[^_:\u0010�X���׿�P\u0007L?����\\�z^y���]J�M�f��� =�C��e[&N;�\u0018(�OzG�ƴ�\u0013?غz�\u0001�f�\t\u000b׳�\u0012r�\\��U@a��Gr7�3�I/̱S�>�Ҭ�F,��J�6�\r�\u001di\"k\u0019w\u0015}��~\u0016\f��E�|��A�\u0017���AH3\u0015Lgц��\u001d�z�v&\f�f����>�zY��\u0013=h��WU�\u0003[�'",
-   "body": "h1xng0tOYG2FTmV5g5Z5aXpcjp6konmXmmdiZHNmf42oaaN9opWgpaeQj3Gudbu3h8F6oYCUnZHChLXLhMqkuMKPy6C8so6gwZSLyZOcpbq4nJ/dzsTlo9ilxb28w7XCvMCpqcbNzMPF9Ofp+7Lpu8nJybrP2Nf0xsDA3QDY9f3g6u0M6d/dD/AY0Nbq6B329RP12fYF5CT3BCXzAeMGKwUhBvEQJwcNCCoLDhf4DjQPQhb4NTgiRiIWFjkeFy8cLR0KISweEVEyNDctLjoyUT5ZOlMvOkEhOTFGP15dPD1ITUBmcUxoY2RRN1tKUnVeU3xjNWRFe0F0ZFKLh1hsfGeRekVyj4NxhohTVZKRaFZuj4xfmXNzf3l1YmRre6x8bISQkYKToLWKmKeNk5B7jpvCq5m7lLHFf4CElpqtyrC7vb6znaDFxrixucWbrbSqnJef2pbf2LOm3Oa4qczr79nP8eTr0dLqycT39svu8vjruQPZ9QXz",
+   "u": "Fgwbs9vpTO9jPCc/a701ccbc59d4898c/CtvkTFyPP04mjI8GfM-7QMhfKoPDlfTmDJJiTK2LZdwadUMZvYT0SFw14Lc2aOeEHPf8M1PRK3TwJXmpuICS4L578wEmkk5VVxkSpQn-fmCcE-n-EeHuMcTWl4sIWh4",
+   "post": ".�\u0017���Y\u0006;\u0015\u0014�1��\u0001X�\u0019\bG����������A\u0015ߝ��\u001e9�\" �\u0016�= AOY��ؙ�-M�NJT��\t\u0016�OZ��D�<'! �ۖ��J\u001b'�\n�.�~D�D{�\f,N��\u0011^M;�_���\u0007sJT�\u0001}%�F\r�R{\u0001�N��\u001c\u0004\u0003��\u0012�x�\u000f�3�Jb\u0010R�,}@!6�\u0002�\u0007����'M�&���q�#�`{/_u�\u0006j��2��\u0010\u0012sV=��W\u0011?���E�e�@\u0013\u001cZ�R�l����Y��(�)\u001a��Y�M�H�#ͣfsH:nC\nv��6��\u001cV�s��$�Ym\u0005:\u0019�\n�qA�=$�U~[�2������i���b6�A+%\f�\u001e\u0002�=a|F�A�1\u001d��",
+   "body": "",
    "ev": "net",
-   "t": "17:21:36"
-  },
-  {
-   "m": "GET",
-   "s": 401,
-   "u": "tVWCX77LXdCVfdEZPIt2BpcMrJtJQecIbVnTTbmQVhzI4BdwIeNVw0yqAm-3zvmAp_y5RauLOGBtwsLNROF3BWcjkC-SsXAuqtoERq2OT2Z6xWhBa75IV2T1nuPIo_DfaBLi29L6hkqORCuLZuTtIk2Ot2cH2NfU",
-   "post": "",
-   "body": "J",
-   "ev": "net",
-   "t": "17:21:36"
+   "t": "17:34:44"
   },
   {
    "m": "POST",
    "s": 200,
-   "u": "IRCM8CmekH3Q/a701c3391cee8982/Cplc4ppCocR9rJChna-cH_Kma4Wnhf2kMxk60r1czUUEpT3PtjTqXXF2O9ma2tA6CNxfGNLOEowTRDz3QQNHe7PXvj8l1KiJDxSnkyCBxbZ-HyQhuwK_i6rdtCH-zERELg",
-   "post": "�9�\u0004j�*c�N�Ό����c�\u0017�6��Љ�a���\u0018��bX��0�^\u0017��e\u0003Y�a7�R��%7�\u000e����:\u0007�\u0016=\r��)\u0014tM�<�t�e$����ѡ�*r������~\\�>�DU��g�h͎\u000b\u0003cz\u0011sh�'���\u0001R\u0002���\u0000�2������._�\u0019\u001d�7(��f�v8��ٝSD�=��*u�v�'9o\b�H{?h\u0012W��[:�����qy\u001b��\u0019}�r\b\u000e��Z\u0015\f\u001a\u0014������ RQ\u0006��o�_{�Q�LES܁��AzR�Gc�P>�=�<�\t�]�bf�\u0007=�$D����.虶^KW��`�F򡪓6���\u0006���z�=Q�BC��|\u0012\nQ2�ߖ\u0007�r��U�[�",
-   "body": "dUxwZI2NdXCHeX1bj4Jgk2KeY3SdnYWmm4yqbZ+SbqVvhHWgj3SYp52Qfn+Ul5yQubmemra6fJ+7rorBh6CRnb2QtMO5q5aTlZm0rNXVvZnPtdui18qm3emn37zx4NHJ0sG+5vPPyNbF2ti1z9Ty4gPTv+Xj3uMC/ALX3tkPAfPO5wD18xgS2RAG2/3aIA4d4+8i+OXn8uvlBhsZGfv+8v0B8iwlJBf59i86NSwWNfUZNUX5RRVFISRFIyQnCSpQLE0xL1E1VTEzXxZYXz0hLDxWOychRWclQyZmPF1DXzxiLkBWR2s5RVN8cT6CTX1fW4VXOlpVh2Vaj4lraGJzcWtIlVdSZVaNdJFygXegkWNwl2WAf2d6mISgoIiIr6Vmb5GztJCom26lqpNywbO9oJuDgoahxrl+q62txJ7T0a6rlY6WzMeWjqipnbS42qKWrefh4ajb6ODE3Nmi6fPwzczotdLQ97K6ycn68NDNBQTbuPm6BdXG",
+   "u": "Fgwbs9vpTO9jPCc/a701ccbc59d4898c/CtvkTFyPP04mjI8GfM-7QMhfKoPDlfTmDJJiTK2LZdwadUMZvYT0SFw14Lc2aOeEHPf8M1PRK3TwJXmpuICS4L578wEmkk5VVxkSpQn-fmCcE-n-EeHuMcTWl4sIWh4",
+   "post": ".�\u0017���Y\u0006;\u0015\u0014�1��\u0001X�\u0019\bG����������A\u0015ߝ��\u001e9�\" �\u0016�= AOY��ؙ�-M�NJT��\t\u0016�OZ��D�<'! �ۖ��J\u001b'�\n�.�~D�D{�\f,N��\u0011^M;�_���\u0007sJT�\u0001}%�F\r�R{\u0007�\u0012ҩ\u0001��F�\u0006�\u0003c��\u0010/~:\u001dA�v�F��J�f\u0017�I�X��\u0013?\u0001��z�����\u001aBMO�Hu1՗7gy�1��s_�\u0014m�,\u001cYج꼜ާN\u0003}��\u0014�+�L�s��؅ ����n)�X�\u000e�U�p\u000b\u0013��J�e�%�0ؓ0�Y\b��\u001d�MN��i�A������\\�;&�b\u0015�� '�uT���\u001a\r.��El\u0001�\u0018e��\r���ԙ�(s\u001e�",
+   "body": "",
    "ev": "net",
-   "t": "17:21:37"
+   "t": "17:34:44"
   },
   {
    "m": "POST",
    "s": 200,
-   "u": "IRCM8CmekH3Q/a701c3391cee8982/Cplc4ppCocR9rJChna-cH_Kma4Wnhf2kMxk60r1czUUEpT3PtjTqXXF2O9ma2tA6CNxfGNLOEowTRDz3QQNHe7PXvj8l1KiJDxSnkyCBxbZ-HyQhuwK_i6rdtCH-zERELg",
-   "post": "�9�\u0004j�*c�N�Ό����c�\u0017�6��Љ�a���\u0018��bX��0�^\u0017��e\u0003Y�a7�R��%7�\u000e����:\u0007�\u0016=\r��)\u0014tM�<�t�e$����ѡ�*r������~\\�>�DU��g�h͎\u000b\u0003cz\u0011sh�'���\u0001R\u0005m\u0000�ڹA٠.�����xc�\u000bP�M��5�3Sش\t\u0007,\u0013�fl�\u001dly7��p�sΤ-��u>.�=��>���\u0017���*!}���9�\u0012ݽ�� �Cz\u0004\u0011�b\u001d�\u0001�g��Qo��\n\f�6�(\\'��1u-��A���v\u000f��팙:�V�q���D �R\u0013�:�����o�\u001d\u0005�C\u0005���z��\\��h'���g�ܣ[�W{8�ͻ9+ܳ���ģĕ",
-   "body": "dUdgiG5ndYh8aXublqKRfmKdlph+eIh/gWqCapF6qaCJjq6ojo2HmbK1knq+f7ikusa0mb3Duryilqe+j7mmjrWdt8SylKzMsqu43MCzwbnUuaOd0Lic3KWrwtDHw+Lxr+Dt1Oj6w8Xm8OnJ3d+6wsHYBdTGxsj0/QLizdwDEw/KExP0+OYP4+bW/Bb4Ig4iF/UhJhwKKi3+IybuJREQ7wbxNgIrGTcFLDALPBP9Avk7JyD+Mz87KkI2JB4jLSVATE0pSkRQRlJTLhwxOTI8WVtdYihgS1oeQjk9QEZoUT9HQClTYntZZG44TVJyYUKFc1d0ZXN2dmx2ZoaHgl6RU1NMa5SUZFlOh2uglIBqopmAoYB+eKaibGOMfoaDh4Gfpn+nlHGSt7q+jHWPgaCSmpaDr7O6k7mboK6goY3Epq6ssNeTtabNlbicubPVoKKesebR6NrJyaPWrMbqrc3O8cmv9fP27Ou8vMzn+PzL1QYC3sfeBtbE",
+   "u": "Fgwbs9vpTO9jPCc/a701d01e2e9e7d71/CigoN2QyFcKFz3vKdCj8LYUJX3lirt0IwBeFpiohKDLGV-AkHkGTzoaJdc2eJuI_x76A9HK8zsSPBXz9PQnMkyNoLk8BYmopbUaygmwls_gFNecc1wAvFkRt2eOIV-s",
+   "post": " �t\u0019\u000ff?\u0004�.X\u0014���\u0004)c'A&I�籦�q��^��k1�.�\u0019*�\u000f�\u0010��\nR�9#`�BN�\u0015\u001c\n�\"�vT\u0017AX��BǱ�ﶏ-{��7fl0t7S�\u0019��КX��o�w\u0010��^Gv���\b{�;>�9�\u000e\u0011]P\u0014����\u000b\u0005Ҭ}~m�2��=�&\u0015\u001e\u00138��[�r$���\u0006�8E)&:�\\�X�tY82�q�\u0014\t�3{��]�\u0012&�敡�A\u000b_�H\u0018���+s\u0005����z�a|wn��\u0001!|�\u001d��/au�9ʩ��y�^f���߬�\u0019x�J��\r�;�T�:�\u0010��������Բ�U��c�\u001e@b�\b��}򒗃\u0012Tg����\u0019\u0006�\u0013̄m��~-��\u0002M�\u0005<V넢\u0017��$",
+   "body": "",
    "ev": "net",
-   "t": "17:21:39"
+   "t": "17:34:44"
   },
   {
-   "tag": "start",
-   "seq": 1,
-   "ev": "pause_begin",
-   "t": "17:21:40"
+   "m": "POST",
+   "s": 200,
+   "u": "Fgwbs9vpTO9jPCc/a701d01e2e9e7d71/CigoN2QyFcKFz3vKdCj8LYUJX3lirt0IwBeFpiohKDLGV-AkHkGTzoaJdc2eJuI_x76A9HK8zsSPBXz9PQnMkyNoLk8BYmopbUaygmwls_gFNecc1wAvFkRt2eOIV-s",
+   "post": " �t\u0019\u000ff?\u0004�.X\u0014���\u0004)c'A&I�籦�q��^��k1�.�\u0019*�\u000f�\u0010��\nR�9#`�BN�\u0015\u001c\n�\"�vT\u0017AX��BǱ�ﶏ-{��7fl0t7S�\u0019��КX��o�w\u0010��^Gv���\b{�;>�9�\u000e\u0011]P\u0014����\u000b\u0003=ݽ\u001d\\�m��\u001bM����&�����]���+t��\u000e�3d]\u0015&������M\u0007L��\u0016���E'�Cfm�\u0006����1�d\u000b�b\n��\u001fF\u000e��\u001fy%\u001c�{|���(���{!��\u000fԠ�\u000eH$\u0011\u0015\u000e7ԫT��5�N\f���x>0\u0016���΀�X[�\t3\u0007�+~�Z�y\u001b������n\u0003נ�\u001f�y8��I`�Ċ���\"�h��9�\u0010�\u0004\u0014��5��",
+   "body": "",
+   "ev": "net",
+   "t": "17:34:44"
   },
   {
-   "seq": 1,
-   "res": "[('sleep', 10)]",
+   "m": "POST",
+   "s": 200,
+   "u": "Fgwbs9vpTO9jPCc/a701d38c59eb5ca1/CsasepxStfRUQaJs5KJl9RyNF2-wScc2jQaX8BWlFI-uj5NEbuzXrXJuu_tWPznLNiJPHxe8PJZFUPxCwaookj0AA8FTRj-jMXPlQ4l7Vg-Z9iijZgbVL7VjVNRusnE",
+   "post": "\u0014Z�z���\b'\u001dy�n*�<ja�K�r�Μ@����O��\u0016��\u0016�����>&�Ś�\u0011\u001d΍Ҍ,8\u001f\u0014w�H&D�ƿsz��\u0015�\u000f��K\fX�\u0019\u0005��̞�ǅ���V�����Y�)2틳o\u0005\r@����O\u0016S��\u0006\rqZ�\u000e\b\u0006kO�\r�ra�x\u0000A�Tn�����r.��\u0017\u001c�t�A�\u0018ڙ=c�[)��t)\u000b!��C?�\u001c���\\�\u0015\u001d���ʺ�:\"\u001bǕ��p����\u0017~�� ��u\u0002ύBh��}���=�\n@%��Ρ\u0007x�\u001e\u0005�\u001fJ#^��F&ok��m�\bc_1�,�L1W�\u001b� �\u0017�G̒���;\"�a��]�H\u0017\t���\b44\u0006\u0016�*���ɋ���\u000f\\��J]�_��\nDӟ,",
+   "body": "",
+   "ev": "net",
+   "t": "17:34:44"
+  },
+  {
+   "seq": 2,
+   "res": "[('goto', 'https://www.bitpay.com/'), ('sleep', 6)]",
    "ev": "cmds",
-   "t": "17:24:51"
-  },
-  {
-   "m": "POST",
-   "s": 200,
-   "u": "OMDjHGhy0cVuruY/a701c325ab8cc4a7/CkaGX3TT9aQpdoNFqzQ5UOkliq8avLUV9SeUxYGyKqdDR-oGJIeekeuv8_sn1uDQeaMcbilDwJdHpkCt4-cJpzEQz6MJqQJhgKnb3hidJ1ZB9jxqKcB11B6glQIGSqA",
-   "post": "���)\u0016ԩ�@��2^�y)3\u0016�氾�Ϝe���/����\u000b^r��l<���&�T�r Mp���̃\u001e��$�\u001a\u001d\u0018�\u0011�p?i/\u0000�7�����^�U9U�V�޶��G�22\u0014MY��$g�\tņw֍5\u001cUɝ \u00151G�2�\n�\u0002��w\u001cj�T��\u001c�Rv\u001d�qA�M�v\n��C��\u0017�����}��K�M>�:��3�haqT8�Zy\t�{��4��\r�_wf�L\u0010.t�u\u0012�Ne�b�y\u0019<��Ή\u0018�=0�Y��\u001ba�qr�c�n\u000e�݇\u001c�����\u0002�8��#\b����u��hI+{\u0011�kxU�2xw�Ssj6�C\u000e5\u0014���\u0002�\u0007��9M�5�\u0016��h,hB�<��$B/��nz�T",
-   "body": "",
-   "ev": "net",
-   "t": "17:24:51"
-  },
-  {
-   "m": "POST",
-   "s": 200,
-   "u": "Fgwbs9vpTO9jPCc/a701c655ada62e05/CjPZTKYAKkuRZZJdFhy-IuWSnbFEIIf4yF4VeoNBiw7K_dGAzpM1jWMKBMm2Us7j0kzThXD9R0osegOptxX2bZXmNYOpk43FFvcghsIRxYdyes8U-4IkPFLXSwdq7f4",
-   "post": "�T̜\u001a���0�����,$��0�|�(\u0014`>�}\u000b\u001c۳��8�\u0004�D�\u0010\r\u0010\u0007<_�٥3��\u0002,�_���n�Mm�$\u001b�*��\tUsy\u0005.���\u0014�\u000b��\u0015��zţ\u001a�\u0019��wc\u0015{����i_�]�ި$,ճ�\u0005\u000e�1�c��\\�\u0000j��\u0017��Wt���z�^x\r�l�]�<��\u0015KX�B\u0012�\u0007��ҕͯ���΂s�\u0016�\u0000  +��`+�Ջ�\u0019N�k�4�0�mQ&�+A`��\r_��ՂQ�O9��w���p� \b�\u001aՖ=\f`\u001cL����\u001bL\u001a�/�\u0011w�̍�캭uC��\u001f��˵�]\u0005�̘�3; ��$�)\u0012VȌ��Y���.\u00034(~�`�S.?�Y���$3\tDu�����A\u0005U4�",
-   "body": "kn+Alrm5y8GLha6KjoXG0au2uLmWrdaVydegwdG+wZ694cm6v8rNutjrzKnd662z7dLVssa60cbT3uj3+97YvfH93uYB6eHE7hESE8vuCAXV9wz5G/EH5trr/u/y7BoHGQkdCfgHIAsAGA0SDikQN+gCOe8Y8RQp+RMz/hdD9i84KTFEOy1BJ0IiQS9RSwslTxRVTUwuL19dQVE1XEUeQGZRN15kZGElX0NEOmhsT15tQEtZRHZTb3FTbYB4VEJhgIZ1eYdJhWN/iH1Nkmh9bYdSmY+bjHFsV4hyWWB5mnKhgH6Ec16pe4RtkWyzf4SRkYprrna9sL2Wdq+OlKKtnLqdt4CYfsiKo6+HpsDPkqST1s6Ts47PqLmXtt+vs76i0dXhyqu058vbyeDo4dzAxuLJ6LDYxOi609+zBNLY1tfP08bZAwIA3eAL49HcDs8U9hXZ2QnY2QkV3PUcJBQmIQD59h/qCw79KQ0ALPz0EO8yMAz4OAsR",
-   "ev": "net",
-   "t": "17:24:51"
+   "t": "17:34:51"
   },
   {
    "m": "GET",
-   "s": 401,
-   "u": "IYQcqyxSRSDdR7hDzmlNTqTgy-Vi0ZmTKlRUn2HcUxdot87ceatXijCLU2aP-enbJ1AnKdDZOcgA4gdPfhprr6MLjTyQzvCh1-zr7ouV9V6CCJhhGp3qioNLqBZ8ejfFKGARe0kA0yptDaq6vYar1CXDM8FcSwOw",
+   "s": 200,
+   "u": "https://bitpay.com/framer-api/country-check",
+   "post": "",
+   "body": "{\"country\":\"US\",\"state\":\"VA\"}",
+   "ev": "net",
+   "t": "17:34:51"
+  },
+  {
+   "m": "POST",
+   "s": 204,
+   "u": "2Fwww.bitpay.com%2F&dt=BitPay%3A%20The%20Best%20Crypto%20App%20to%20Pay%20with%20Crypto%20%2B%20Accept%20Payments%20%7C&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=1001",
    "post": "",
    "body": "",
    "ev": "net",
-   "t": "17:24:51"
+   "t": "17:34:51"
+  },
+  {
+   "m": "POST",
+   "s": 204,
+   "u": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+   "post": "H4sIAAAAAAAAA0WQQW+cMBCF/wqaa+2uDRizvm2qJELKYdVFuURVZcyQtQrGxbOKUJr/XrFpk+Obp/lm3nuF6PsE5qmqpBCy/sEgucVHesQl+TmAkUIIoQQD8hOCkXpfF6Iqa6WKPYN+nqwPYKDzFO361c0TMLgsIxg4E8VkdrtPawcMXrBLnvDkn4Mdv+PvCyZqejBQoRhKpRWva5dzWeiCD12V81JKlEqIvcMSGET7jA+z7a87A5Yy17LkgyosL3PVc6vzmksnFBZ5V2ulgIFP7WJDGi1hD2awY0IGo7+z",
+   "body": "",
+   "ev": "net",
+   "t": "17:34:51"
+  },
+  {
+   "m": "GET",
+   "s": 200,
+   "u": "https://framerusercontent.com/cms/txJzGRDNvXsJhyTQYXeN/3sdqojJwbIk9ugoN9CdO/IkncDT4Dp-indexes-default-0.framercms?range=12898-13913",
+   "post": "",
+   "body": "\u0000\u0000\u0000\n{\"type\":0}\u0001\u0000\u0000\u0000\tGvifjmnWv\u0000\u0000\u0000)\u0005\u0000\u0000\u0000\tMIdPYyLAS\u0000\u0000\u0000\u0000(�\u0000\u0000\u0001c\u0005\u0000\u0000\u0000\tMIdPYyLAS\u0000\u0000\u0000\u0000*`\u0000\u0000\u0001o\u0005\u0000\u0000\u0000\tMIdPYyLAS\u0000\u0000\u0000\u0000+�\u0000\u0000\u0001w\u0005\u0000\u0000\u0000\tMIdPYyLAS\u0000\u0000\u0000\u0000-F\u0000\u0000\u0001{\u0005\u0000\u0000\u0000\tMIdPYyLAS\u0000\u0000\u0000\u0000.�\u0000\u0000\u0001s\u0005\u0000\u0000\u0000\tMIdPYyLAS\u0000\u0000\u0000\u000004\u0000\u0000\u0001m\u0005\u0000\u0000\u0000\tMIdPYyLAS\u0000\u0000\u0000\u00001�\u0000\u0000\u0001U\u0005\u0000\u0000\u0000\tQJj9fLgFi\u0000\u0000\u0000\u0000\b\u0010\u0000\u0000\u0001\u001d\u0005\u0000\u0000\u0000\tQJj9fLgFi\u0000\u0000\u0000\u0000\t-\u0000\u0000\u0001\u0011\u0005\u0000\u0000\u0000\tUb8OwqOdv\u0000\u0000\u0000\u0000\u0005�\u0000\u0000\u0001#\u0005\u0000\u0000\u0000\tUb8OwqOdv\u0000\u0000\u0000\u0000\u0006�\u0000\u0000\u0001\u0019\u0005\u0000\u0000\u0000\tYTppowJgE\u0000\u0000\u0000\u0000\u0013Z\u0000\u0000\u0001\u0019\u0005\u0000\u0000\u0000\tYTppowJgE\u0000\u0000\u0000\u0000\u0014s\u0000\u0000\u0001+\u0005\u0000\u0000\u0000\tYTppowJgE\u0000\u0000\u0000\u0000\u0015�\u0000\u0000\u0001%\u0005\u0000\u0000\u0000\tYTppowJgE\u0000\u0000\u0000\u0000\u0016�\u0000\u0000\u0001-\u0005\u0000\u0000\u0000\tfl26Pz08Y\u0000\u0000\u0000\u0000\r�\u0000\u0000\u0001\u0015\u0005\u0000\u0000\u0000\tfl26Pz08Y\u0000\u0000\u0000\u0000\u000e�\u0000\u0000\u0001\u0017\u0005\u0000\u0000\u0000\tfl26Pz08Y\u0000\u0000\u0000\u0000\u0010\u0001\u0000\u0000\u0001'\u0005\u0000\u0000\u0000\trsLP87r5u\u0000\u0000\u0000\u0000\u001e�\u0000\u0000\u0001e\u0005\u0000\u0000\u0000\trsLP87r",
+   "ev": "net",
+   "t": "17:34:51"
+  },
+  {
+   "m": "GET",
+   "s": 200,
+   "u": "https://framerusercontent.com/cms/txJzGRDNvXsJhyTQYXeN/3sdqojJwbIk9ugoN9CdO/IkncDT4Dp-indexes-default-0.framercms?range=13914-14437",
+   "post": "",
+   "body": "\u0000\u0000\u0000\n{\"type\":0}\u0001\u0000\u0000\u0000\tKuJsiI2lS\u0000\u0000\u0000)\u0002\u0000\u0000\u0000\u0000\u0000\u0017�\u0000\u0000\u0001'\u0002\u0000\u0000\u0000\u0000\u0000\u0019\u0017\u0000\u0000\u0001%\u0002\u0000\u0000\u0000\u0000\u0000\u001a<\u0000\u0000\u0001#\u0002\u0000\u0000\u0000\u0000\u0000\u001b_\u0000\u0000\u0001'\u0002\u0000\u0000\u0000\u0000\u0000\u001c�\u0000\u0000\u0001%\u0002\u0001\u0000\u0000\u0000\u0000\u0000\u0004\u0000\u0000\u0001\u001a\u0002\u0001\u0000\u0000\u0000\u0000\u0001\u001e\u0000\u0000\u00011\u0002\u0001\u0000\u0000\u0000\u0000\u0002O\u0000\u0000\u0001/\u0002\u0001\u0000\u0000\u0000\u0000\u0003~\u0000\u0000\u0001)\u0002\u0001\u0000\u0000\u0000\u0000\u0004�\u0000\u0000\u0001-\u0002\u0001\u0000\u0000\u0000\u0000\u0005�\u0000\u0000\u0001#\u0002\u0001\u0000\u0000\u0000\u0000\u0006�\u0000\u0000\u0001\u0019\u0002\u0001\u0000\u0000\u0000\u0000\b\u0010\u0000\u0000\u0001\u001d\u0002\u0001\u0000\u0000\u0000\u0000\t-\u0000\u0000\u0001\u0011\u0002\u0001\u0000\u0000\u0000\u0000\n>\u0000\u0000\u00017\u0002\u0001\u0000\u0000\u0000\u0000\u000bu\u0000\u0000\u0001;\u0002\u0001\u0000\u0000\u0000\u0000\f�\u0000\u0000\u0001%\u0002\u0001\u0000\u0000\u0000\u0000\r�\u0000\u0000\u0001\u0015\u0002\u0001\u0000\u0000\u0000\u0000\u000e�\u0000\u0000\u0001\u0017\u0002\u0001\u0000\u0000\u0000\u0000\u0010\u0001\u0000\u0000\u0001'\u0002\u0001\u0000\u0000\u0000\u0000\u0011(\u0000\u0000\u0001!\u0002\u0001\u0000\u0000\u0000\u0000\u0012I\u0000\u0000\u0001\u0011\u0002\u0001\u0000\u0000\u0000\u0000\u0013Z\u0000\u0000\u0001\u0019\u0002\u0001\u0000\u0000\u0000\u0000\u0014s\u0000\u0000\u0001+\u0002\u0001\u0000\u0000\u0000\u0000\u0015�\u0000\u0000\u0001%\u0002\u0001\u0000\u0000\u0000\u0000\u0016�\u0000\u0000\u0001-\u0002\u0001\u0000\u0000\u0000\u0000\u001d�\u0000\u0000\u0001#\u0002\u0001\u0000\u0000\u0000\u0000\u001e�\u0000\u0000\u0001e\u0002\u0001\u0000\u0000\u0000\u0000 3\u0000\u0000\u0001s\u0002\u0001\u0000\u0000\u0000\u0000!�\u0000\u0000\u0001{\u0002\u0001\u0000\u0000\u0000\u0000#!\u0000\u0000\u0001\u0002\u0001\u0000\u0000\u0000\u0000$�\u0000\u0000\u0001w\u0002\u0001\u0000\u0000\u0000\u0000&\u0017\u0000\u0000\u0001q\u0002\u0001\u0000\u0000\u0000\u0000'�\u0000\u0000\u0001u\u0002\u0001\u0000\u0000\u0000\u0000(�\u0000\u0000\u0001c\u0002\u0001\u0000\u0000\u0000\u0000*`\u0000\u0000\u0001o\u0002\u0001\u0000\u0000\u0000\u0000+�\u0000\u0000\u0001w\u0002\u0001\u0000\u0000\u0000\u0000-F\u0000\u0000\u0001{\u0002\u0001\u0000\u0000\u0000\u0000.�\u0000\u0000\u0001s",
+   "ev": "net",
+   "t": "17:34:51"
+  },
+  {
+   "m": "HEAD",
+   "s": 200,
+   "u": "https://www.bitpay.com/download",
+   "post": "",
+   "body": "",
+   "ev": "net",
+   "t": "17:34:51"
+  },
+  {
+   "m": "GET",
+   "s": 200,
+   "u": "https://framerusercontent.com/cms/txJzGRDNvXsJhyTQYXeN/3sdqojJwbIk9ugoN9CdO/IkncDT4Dp-chunk-default-0.framercms?range=6128-13045",
+   "post": "",
+   "body": "\u0000\u000b\u0000\u0000\u0000\u0002id\f\u0000\u0000\u0000\tH4rLQeN9p\u0000\u0000\u0000\tcreatedAt\u0004\u0000\u0000\u0001�\u001d$�\u0017\u0000\u0000\u0000\tupdatedAt\u0004\u0000\u0000\u0001�����\u0000\u0000\u0000\u000epreviousItemId\f\u0000\u0000\u0000\tUjEk_QU2C\u0000\u0000\u0000\nnextItemId\f\u0000\u0000\u0000\tK9PeSpr5x\u0000\u0000\u0000\tcBAFn8F9i\f\u0000\u0000\u0000\u000fLitecoin Wallet\u0000\u0000\u0000\tgJRnhQpKf\f\u0000\u0000\u0000\u000flitecoin-wallet\u0000\u0000\u0000\tmNgORnO42\u0007\u0000\u0000\u0000\u0019{\"webPageId\":\"jOTvd1aKz\"}\u0000\u0000\u0000\twIvlTZpFE\f\u0000\u0000\u0000\u0000\u0000\u0000\u0000\tGvifjmnWv\u0005\u0000\u0000\u0000\tsjLUA_BFK\u0000\u0000\u0000\tKuJsiI2lS\u0002\u0000\u0000\u000b\u0000\u0000\u0000\u0002id\f\u0000\u0000\u0000\tK9PeSpr5x\u0000\u0000\u0000\tcreatedAt\u0004\u0000\u0000\u0001�\u001d$[�\u0000\u0000\u0000\tupdatedAt\u0004\u0000\u0000\u0001�����\u0000\u0000\u0000\u000epreviousItemId\f\u0000\u0000\u0000\tH4rLQeN9p\u0000\u0000\u0000\nnextItemId\f\u0000\u0000\u0000\tSts342r9x\u0000\u0000\u0000\tcBAFn8F9i\f\u0000\u0000\u0000\u000ePolygon Wallet\u0000\u0000\u0000\tgJRnhQpKf\f\u0000\u0000\u0000\u000epolygon-wallet\u0000\u0000\u0000\tmNgORnO42\u0007\u0000",
+   "ev": "net",
+   "t": "17:34:51"
+  },
+  {
+   "m": "HEAD",
+   "s": 200,
+   "u": "https://www.bitpay.com/blog/bitpay-turns-15",
+   "post": "",
+   "body": "",
+   "ev": "net",
+   "t": "17:34:51"
+  },
+  {
+   "m": "GET",
+   "s": 200,
+   "u": "https://framerusercontent.com/cms/tEME5SIwpzOQsfGFVXPi/ORv3ajWudnmHPKkqi8aq/uBxjOHoyh-indexes-default-0.framercms?range=578974-589010",
+   "post": "",
+   "body": "\u0000\u0000\u0000\n{\"type\":0}\u0001\u0000\u0000\u0000\tsmeKJ0NNF\u0000\u0000\u0002\u000f\u0000\u0000\u0000\u0000\u0018;�\u0000\u0000>�\u0004\u0000\u0000\u0001:Wk�\u0000\u0000\u0000\u0000?Ǿ\u0000\u0000\u0005#\u0004\u0000\u0000\u0001;Iv|\u0000\u0000\u0000\u0000?]\u0010\u0000\u0000\u0018�\u0004\u0000\u0000\u0001;٨�\u0000\u0000\u0001\u0000\u0000��\u0000\u0000\u0007�\u0004\u0000\u0000\u0001<\u0002�l\u0000\u0000\u0001\u0000\u0001(x\u0000\u0000\u0007O\u0004\u0000\u0000\u0001<\u0012N�\u0000\u0000\u0001\u0000\u0004\u000b�\u0000\u0000\u0012�\u0004\u0000\u0000\u0001<P\u001a�\u0000\u0000\u0001\u0000\u0000�\u0002\u0000\u0000\u0006Z\u0004\u0000\u0000\u0001<_��\u0000\u0000\u0001\u0000\u0003��\u0000\u0000\u000e�\u0004\u0000\u0000\u0001<d�@\u0000\u0000\u0001\u0000\u0000�\\\u0000\u0000\b�\u0004\u0000\u0000\u0001=[�\u0000\u0000\u0001\u0000\u0002�T\u0000\u0000\u0011\u000e\u0004\u0000\u0000\u0001=��t\u0000\u0000\u0001\u0000\u0000Ց\u0000\u0000\u0017\"\u0004\u0000\u0000\u0001=���\u0000\u0000\u0001\u0000\u0002\u0004�\u0000\u0000\u0010\t\u0004\u0000\u0000\u0001=�\u000b\f\u0000\u0000\u0001\u0000\u00040�\u0000\u0000\u0011�\u0004\u0000\u0000\u0001>/\n<\u0000\u0000\u0001\u0000\u0004\u001e�\u0000\u0000\u0012\u001f\u0004\u0000\u0000\u0001?^�p\u0000\u0000\u0001\u0000\u0002�?\u0000\u0000\u0006�\u0004\u0000\u0000\u0001@�+�\u0000\u0000\u0001\u0000\u0001�8\u0000\u0000\u0012�\u0004\u0000\u0000\u0001A$\u0011\u0010\u0000\u0000\u0001\u0000\u0003��\u0000\u0000\r�\u0004\u0000\u0000\u0001B��8\u0000\u0000\u0001\u0000\u0003�z\u0000\u0000\tS\u0004\u0000\u0000\u0001B���\u0000\u0000\u0001\u0000\u0003�L\u0000\u0000\u0010�\u0004\u0000\u0000\u0001B���\u0000\u0000\u0001\u0000\u0003D�\u0000\u0000\u0012�\u0004\u0000\u0000\u0001C\u0003\u0000|\u0000\u0000\u0001\u0000\u0003�\u0000\u0000\u0000\u000f�\u0004\u0000\u0000\u0001C�X�\u0000\u0000\u0001\u0000\u0003ݞ\u0000\u0000\r�\u0004\u0000\u0000\u0001C���\u0000\u0000\u0001\u0000\u0000�:\u0000\u0000\u0006�\u0004\u0000\u0000\u0001C�K�\u0000\u0000\u0001\u0000\u0001\u0002T\u0000\u0000\u0013�\u0004\u0000\u0000\u0001C�q�\u0000\u0000\u0001\u0000\u0002�b\u0000\u0000\u0007�\u0004\u0000\u0000\u0001D-",
+   "ev": "net",
+   "t": "17:34:51"
+  },
+  {
+   "m": "GET",
+   "s": 200,
+   "u": "https://framerusercontent.com/cms/tEME5SIwpzOQsfGFVXPi/ORv3ajWudnmHPKkqi8aq/uBxjOHoyh-indexes-default-0.framercms?range=0-12672",
+   "post": "",
+   "body": "\u0000\u0000\u0000\n{\"type\":1}\u0001\u0000\u0000\u0000\u0002id\u0000\u0000\u0002\u000f\f\u0000\u0000\u0000\tA5wq7y1a2\u0000\u0001\u0000\u0016�0\u0000\u0000\u001b�\f\u0000\u0000\u0000\tABpurN4_k\u0000\u0000\u0000*h�\u0000\u0000#�\f\u0000\u0000\u0000\tAFajQ9MIn\u0000\u0000\u00005z�\u0000\u0000)\u0000\f\u0000\u0000\u0000\tAIGHYmhWp\u0000\u0000\u0000\u0018�\\\u0000\u00007�\f\u0000\u0000\u0000\tATiri6SUk\u0000\u0000\u0000#2_\u0000\u0000G�\f\u0000\u0000\u0000\tAX2Fb04H_\u0000\u0001\u0000\u0016��\u0000\u0000\u000e�\f\u0000\u0000\u0000\tAYzBb2WtQ\u0000\u0001\u0000\u0000��\u0000\u0000\u000b�\f\u0000\u0000\u0000\tAf4oOS_uO\u0000\u0001\u0000 F�\u0000\u0000=�\f\u0000\u0000\u0000\tAfVQrHEuF\u0000\u0001\u0000\u001c�8\u0000\u0000\u0010\u0019\f\u0000\u0000\u0000\tAiUlxzJgq\u0000\u0001\u0000\u0004\u000b�\u0000\u0000\u0012�\f\u0000\u0000\u0000\tAnO1BYfUw\u0000\u0000\u00008��\u0000\u0000\u0017�\f\u0000\u0000\u0000\tAqmkKhM__\u0000\u0001\u0000\u0004��\u0000\u0000!\t\f\u0000\u0000\u0000\tAwkkOFsla\u0000\u0000\u0000\u0005�\u0000\u0000F3\f\u0000\u0000\u0000\tAyHlzoJy1\u0000\u0000\u0000\u001c\u0010�\u0000\u0000&t\f\u0000\u0000\u0000\tB42HWBfKV\u0000\u0000\u00005�&\u0000\u0000+�\f\u0000\u0000\u0000\tB71SstX0_\u0000\u0001\u0000\t��\u0000\u0000Qp\f\u0000\u0000\u0000\tBEVw6ckoA\u0000\u0001\u0000\u0013~�\u0000\u0000Yd\f\u0000\u0000\u0000\tBGbqoORKQ\u0000\u0000\u00008vQ\u0000\u0000\u0012�\f\u0000\u0000\u0000\tBIm_guRpg\u0000\u0000\u0000>�%\u0000\u0000 �\f\u0000\u0000\u0000\tBOoDQ2ukq\u0000\u0001\u0000\u0012��",
+   "ev": "net",
+   "t": "17:34:51"
+  },
+  {
+   "m": "GET",
+   "s": 200,
+   "u": "https://framerusercontent.com/cms/tEME5SIwpzOQsfGFVXPi/ORv3ajWudnmHPKkqi8aq/uBxjOHoyh-chunk-default-0.framercms?range=4-40876%2C61126-67345",
+   "post": "",
+   "body": "\u0000!\u0000\u0000\u0000\u0002id\f\u0000\u0000\u0000\tGFrJqxvuG\u0000\u0000\u0000\tcreatedAt\u0004\u0000\u0000\u0001�\\an\u001e\u0000\u0000\u0000\tupdatedAt\u0004\u0000\u0000\u0001�\\�oI\u0000\u0000\u0000\nnextItemId\f\u0000\u0000\u0000\tYIIOPGCQb\u0000\u0000\u0000\tdYuFMJc2Y\f\u0000\u0000\u0000=Buy It, Hold It, Spend It: Tether Gold (XAUt) Comes to BitPay\u0000\u0000\u0000\tFwul7VpD2\f\u0000\u0000\u0000BTether Gold (XAUt): Buy It, Hold It, Spend It with BitPay | BitPay\u0000\u0000\u0000\tNhBoIk6jR\f\u0000\u0000\u0001<BitPay now supports Tether Gold (XAUt) payments, and JM Bullion is the first BitPay merchant to accept XAUt as payment at checkout. As one of the first payment processors to support XAUt, BitPay is making it available across ",
+   "ev": "net",
+   "t": "17:34:51"
+  },
+  {
+   "m": "GET",
+   "s": 200,
+   "u": "https://api.framer.com/auth/web/access-token?source=editorbar",
+   "post": "",
+   "body": "{\"message\":\"Expected unauthorized request\"}",
+   "ev": "net",
+   "t": "17:34:51"
   },
   {
    "m": "POST",
    "s": 200,
-   "u": "_jgqS4fesvbg/a701c6581ed5d6c8/CrvpMhNQYIThk9bwTk9OTkOw5ZLg8DvZWrsg4yO8l85JdmF8pRF17JIA26w8GBm0pJmn7HRswdneT5aM8Dqz5l9xSJgGaUq2UxbHxDzSEvi_qROx_xXlfROFzHe5wLcEoA",
-   "post": "�\"\u0000�*�\u0002&��\u0010'�xk��T퍧\u001dD���R�A\t�ޤi\u0018���Jv�c,q*\u000e�\u001d��4\u0016!O� ���/\u0007��\u0017�\"�\u001e�\u0002M�\n��\u0006i�<3)55��SC\t&\u0000\u001bz(�K�\"c�J&C�ũD��R����\u0000�NE��>��{˯\u0000q\u0017�F)z*X�L��\u0017�ǥ\"�jC��Ȉ�2��#>�h��Q��>v�\tu|��K�k���^W���C��n�5Xvyj\u0004*�\u000f\f��r7�\u00192�I2\b��n@\u0013��9���YI���憁>��~O��_\u0013�͕(5g��\u0006���\u0002l];%׸]\u000b@Yx��Ҋ!��|�YQ\u0006�ܞ�D\u001aנ\u0002��\u0014�y��|Bۉ�\u0001��O�$K�T����0�����1��",
-   "body": "ocWfo5vDiZimrMmsqdLLhtSxpNempafU2tuamp/hu8+336XlvejhyNu45+PNy8zBx++yys7409jc2Peyv/LAA9LO2wEHBtMMBefqDeMM0O7p6wr0FhsUzh8gCCHzHe7s7wAa4Rb8GSH65/0A7PEGEQc4MhI3Jyb2HD4eHvcrNyYcFzcxGAVGG0gjKys+TBRFFBEoMRlcTzFQQE5LQEFkYiRIQV9jXClsPUI8UGttLXZnYEU4dFtGfDw+Tzt+Q3tAf4JpfYN8RYl6d1BLi0qAlG5UU1KTjnqceohvaY+McXOggGGlm355ZqeeoK2thaSQiK92rpe0i4+cko15vKyNmb+8tMW/g6rJqqGPssytotGolaTO1Lq22aiY4N3itp/g4L+758upuOPo2qzg7NDw8d+0s8/05vG03+e+8PLrv7sB4/QG4t7ZxgnoAREDDM8KEAb0BBQU8hP2CNwAHBkRJSYpFSn2FOggKCYtLiAs8QUxIhP5NhsT",
+   "u": "https://api.app.bullseye.so/api/v1/visitor-tracking/track",
+   "post": "{\"clientSessionId\":\"dfc76a33-a1aa-4743-a30f-54a4ce3f7a5d\",\"apiKey\":\"6fe7e561-2477-4d53-8c76-b3d4750a12ca\",\"url\":\"https://www.bitpay.com/\",\"timezone\":\"America/New_York\",\"language\":\"en-US\",\"screenWidth\":1366,\"screenHeight\":900,\"viewportWidth\":1366,\"viewportHeight\":900}",
+   "body": "{}",
    "ev": "net",
-   "t": "17:24:52"
-  },
-  {
-   "m": "POST",
-   "s": 200,
-   "u": "_jgqS4fesvbg/a701c6581ed5d6c8/CrvpMhNQYIThk9bwTk9OTkOw5ZLg8DvZWrsg4yO8l85JdmF8pRF17JIA26w8GBm0pJmn7HRswdneT5aM8Dqz5l9xSJgGaUq2UxbHxDzSEvi_qROx_xXlfROFzHe5wLcEoA",
-   "post": "�\"\u0000�*�\u0002&��\u0010'�xk��T퍧\u001dD���R�A\t�ޤi\u0018���Jv�c,q*\u000e�\u001d��4\u0016!O� ���/\u0007��\u0017�\"�\u001e�\u0002M�\n��\u0006i�<3)55��SC\t&\u0000\u001bz(�K�\"c�J&C�ũD��R����\u0000�NE��>��{˯\u0001��=��d��\u0006�{��7��_�X�>I\u0003�>�7�s\u000b\u0002�\u001e�h�\t1�_\u0002h���ͽ�\u0011�+\u0010���=Sp�,�yA�d\b��\u001er\u0007i�ox��}\u0017\u001d\u001e(�w\u001f�t�N//���b\u0015߹%�+4��4Ż�-P6e�#GF�\u0011�\u0010�\"�\tJ�\u0006܉���M=��JцS*DE��y�\u000f\u000e`�?����r��9�\u0010j�i�1�:�v\u0018��u)mM�\"LJ�",
-   "body": "oX3BpJu/m77El6fIjY6PnKKg0KzHjMm4r9WXrry7u9ytrtDptrTktbftpszD7bOv7+XP8Pbz9ej35v3c0/vBwdT03MPW1AIOAd8R2BDj/s/nBuf3DOLr8c/WExb93gUaAv4ACfYDLPcBJS/4MuoNKCI1AOo5DDY6HCc+ISI5OyI4EDEzPjsKBkEwCjobUFQxEBcRNhUbUi8oMVleLGFkTlhiJmNcV0w1K0dAOmQpMVQ/SHE3MlB8dzl8cTs+a4BlRnNDWEV2gUNNZlxeTkVfkIqEcnFTcnBuW3ZaoVqEjV5YlWGTYqaZaaeHh6mpe7CWpXCCgbuanJKojLuqirCUt5HHu7qrvYzLvL6PraTMj56lz8iskMXYy9Sq153SsbnWmMSgtOi/taq25c3q39716q3Wr7m05/P62s30AfXzvcXP0P0GyuDH98fKBP0NzuzUDwoUDxQGCRId++4S390b+PH6BPsFAgv+6OUHDisl8BMs9gMJNRI6",
-   "ev": "net",
-   "t": "17:24:52"
+   "t": "17:34:51"
   }
  ],
- "seq": 2,
- "shot": "shot_002.jpg",
- "cmd_seq": 1,
- "last_cmds": "[('sleep', 10)]"
+ "seq": 3,
+ "shot": "shot_003.jpg",
+ "cmd_seq": 2,
+ "last_cmds": "[('goto', 'https://www.bitpay.com/'), ('sleep', 6)]"
 }
